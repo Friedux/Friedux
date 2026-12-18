@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Josua – aka **Friedux**
 
-- 🏗️ I’m currently working on **rdx** -- A CLI Wrapper to improve on the Linux tool ripgrep for a better search experience in the shell
-- 👀 I’m currently learning **TypeScript** and **Vue js**  
+- 🏗️ I’m currently working on **rgx** -- A CLI Wrapper to improve on the Linux tool ripgrep for a better search experience in the shell
+- 👀 I’m currently learning **TypeScript** and **Vue js**, **Nvim** and **tmux**   
 - 🛠️ Tech I use: Java, TypeScript, Vue js, Gradle, IntelliJ  
 - 📫 Connect on [LinkedIn](https://www.linkedin.com/in/josua-friederichs-6ab023313/)
 
